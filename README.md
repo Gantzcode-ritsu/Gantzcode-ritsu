@@ -5,7 +5,7 @@
       <p><b>Informatics Engineering Student • Cybersecurity Enthusiast • Linux Tinkerer</b></p>
       <p><i>Exploring the depths of system engineering, packet analysis, and Wayland ricing from Cirebon, Indonesia.</i></p>
       <p>
-        <img src="https://img.shields.io/badge/OS-Arch%20Linux%20%7C%20CachyOS%20%7C%20Fedora-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="OS" />
+        <img src="https://img.shields.io/badge/OS-Linux%20Mint%20%7C%20CachyOS%20%7C%20Windows-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="OS" />
         <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Systems-red?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Focus" />
       </p>
     </td>
@@ -24,7 +24,7 @@
 ### 👨‍💻 About Me
 - 🎓 First-year **Informatics Engineering** student at Universitas Swadaya Gunung Jati.
 - 🔐 Aspiring **Cybersecurity & System Engineer** — currently sharpening skills on **TryHackMe**, **Hack The Box**, and **OPSWAT Academy** certifications.
-- 🐧 Daily driving Linux (**Arch / CachyOS / Fedora**) with Wayland compositors (**Hyprland**, **Niri**) and terminal-first workflows.
+- 🐧 Daily driving **Linux Mint**, **CachyOS**, and **Windows** with Wayland compositors (**Hyprland**, **Niri**) and terminal-first workflows.
 - 🛠️ Love tinkering with low-level stuff, Android custom ROMs/kernels, hardware repairs, and SBC projects (**Raspberry Pi / ESP8266**).
 - ✍️ Outside the terminal, I write creative fiction and play rhythm/strategy/FPS games.
 
