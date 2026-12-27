@@ -81,8 +81,7 @@
 
 ### 📫 Connect with Me
 - **GitHub:** [@Gantzcode-ritsu](https://github.com/Gantzcode-ritsu)
-- **TryHackMe / Hack The Box:** *Ganti dengan link profilmu di sini*
-- **Email:** *Ganti dengan emailmu di sini*
+- **Email:** *m.yuganta08@gmail.com*
 
 <div align="center">
   <sub><i>"Keep it clean, keep it terminal."</i></sub>
