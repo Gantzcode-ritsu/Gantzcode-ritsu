@@ -10,7 +10,7 @@
       </p>
     </td>
     <td valign="middle" align="center" width="35%">
-      <img src="./assets/tohru.gif" alt="Tohru Dragon Maid GIF" width="240" />
+      <img src="assets/Tohru.gif" alt="Tohru Dragon Maid GIF" width="240" />
     </td>
   </tr>
 </table>
